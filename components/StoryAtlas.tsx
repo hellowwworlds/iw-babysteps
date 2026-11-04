@@ -67,7 +67,7 @@ export function StoryAtlas() {
       style: "https://tiles.openfreemap.org/styles/liberty",
       center: [8, 48],
       zoom: 3.2,
-      attributionControl: true,
+      attributionControl: {},
     });
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
     mapRef.current = map;

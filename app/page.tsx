@@ -1,5 +1,5 @@
-import { WorldMap } from "@/components/WorldMap";
+import { MapPageClient } from "@/components/map/MapPageClient";
 
 export default function HomePage() {
-  return <WorldMap />;
+  return <MapPageClient />;
 }
