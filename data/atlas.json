@@ -1,0 +1,441 @@
+{
+  "places": [
+    {
+      "id": "place-perry-66",
+      "name": "66 Perry Street",
+      "lat": 40.73562,
+      "lng": -74.00483,
+      "locality": "New York",
+      "region": "Manhattan",
+      "country": "United States"
+    },
+    {
+      "id": "place-bedford-90",
+      "name": "90 Bedford Street",
+      "lat": 40.73164,
+      "lng": -74.00513,
+      "locality": "New York",
+      "region": "Manhattan",
+      "country": "United States"
+    },
+    {
+      "id": "place-elephant-house",
+      "name": "The Elephant House",
+      "lat": 55.94654,
+      "lng": -3.18364,
+      "locality": "Edinburgh",
+      "region": "Scotland",
+      "country": "United Kingdom",
+      "countryNote": "Scotland within the UK; the city long predates current borders."
+    },
+    {
+      "id": "place-christ-church",
+      "name": "Christ Church College Hall",
+      "lat": 51.75016,
+      "lng": -1.25575,
+      "locality": "Oxford",
+      "region": "England",
+      "country": "United Kingdom"
+    },
+    {
+      "id": "place-alnwick",
+      "name": "Alnwick Castle",
+      "lat": 55.41564,
+      "lng": -1.70604,
+      "locality": "Alnwick",
+      "region": "Northumberland",
+      "country": "United Kingdom"
+    },
+    {
+      "id": "place-glenfinnan",
+      "name": "Glenfinnan Viaduct",
+      "lat": 56.87635,
+      "lng": -5.43172,
+      "locality": "Glenfinnan",
+      "region": "Scotland",
+      "country": "United Kingdom"
+    },
+    {
+      "id": "place-kings-cross",
+      "name": "King's Cross Station",
+      "lat": 51.53195,
+      "lng": -0.12387,
+      "locality": "London",
+      "region": "England",
+      "country": "United Kingdom"
+    },
+    {
+      "id": "place-leadenhall",
+      "name": "Leadenhall Market",
+      "lat": 51.51279,
+      "lng": -0.08347,
+      "locality": "London",
+      "region": "England",
+      "country": "United Kingdom"
+    },
+    {
+      "id": "place-gloucester-cathedral",
+      "name": "Gloucester Cathedral",
+      "lat": 51.86743,
+      "lng": -2.24683,
+      "locality": "Gloucester",
+      "region": "England",
+      "country": "United Kingdom"
+    },
+    {
+      "id": "place-deux-moulins",
+      "name": "Café des 2 Moulins",
+      "lat": 48.88492,
+      "lng": 2.33348,
+      "locality": "Paris",
+      "region": "Île-de-France",
+      "country": "France"
+    },
+    {
+      "id": "place-shakespeare",
+      "name": "Shakespeare and Company",
+      "lat": 48.85264,
+      "lng": 2.34722,
+      "locality": "Paris",
+      "region": "Île-de-France",
+      "country": "France"
+    },
+    {
+      "id": "place-saint-etienne",
+      "name": "Saint-Étienne-du-Mont",
+      "lat": 48.84664,
+      "lng": 2.34779,
+      "locality": "Paris",
+      "region": "Île-de-France",
+      "country": "France"
+    },
+    {
+      "id": "place-louvre",
+      "name": "Louvre Museum",
+      "lat": 48.86061,
+      "lng": 2.33764,
+      "locality": "Paris",
+      "region": "Île-de-France",
+      "country": "France"
+    },
+    {
+      "id": "place-notre-dame",
+      "name": "Notre-Dame de Paris",
+      "lat": 48.85297,
+      "lng": 2.3499,
+      "locality": "Paris",
+      "region": "Île-de-France",
+      "country": "France"
+    },
+    {
+      "id": "place-saint-sulpice",
+      "name": "Saint-Sulpice",
+      "lat": 48.85089,
+      "lng": 2.33487,
+      "locality": "Paris",
+      "region": "Île-de-France",
+      "country": "France"
+    },
+    {
+      "id": "place-estrapade",
+      "name": "Place de l'Estrapade",
+      "lat": 48.8457,
+      "lng": 2.3456,
+      "locality": "Paris",
+      "region": "Île-de-France",
+      "country": "France"
+    },
+    {
+      "id": "place-closerie",
+      "name": "La Closerie des Lilas",
+      "lat": 48.8402,
+      "lng": 2.3369,
+      "locality": "Paris",
+      "region": "Île-de-France",
+      "country": "France"
+    },
+    {
+      "id": "place-canal-st-martin",
+      "name": "Canal Saint-Martin",
+      "lat": 48.8715,
+      "lng": 2.3658,
+      "locality": "Paris",
+      "region": "Île-de-France",
+      "country": "France"
+    }
+  ],
+  "works": [
+    {
+      "id": "work-satc",
+      "title": "Sex and the City",
+      "kind": "tv",
+      "year": 1998,
+      "franchise": "Sex and the City",
+      "summary": "HBO series following Carrie Bradshaw and friends in New York."
+    },
+    {
+      "id": "work-friends",
+      "title": "Friends",
+      "kind": "tv",
+      "year": 1994,
+      "summary": "Sitcom set around a West Village apartment building in New York."
+    },
+    {
+      "id": "work-hp-books",
+      "title": "Harry Potter",
+      "kind": "book",
+      "year": 1997,
+      "franchise": "Harry Potter",
+      "summary": "J.K. Rowling's novel series set in a hidden magical Britain."
+    },
+    {
+      "id": "work-hp-films",
+      "title": "Harry Potter (films)",
+      "kind": "movie",
+      "year": 2001,
+      "franchise": "Harry Potter",
+      "summary": "Warner Bros. film adaptations of the Harry Potter novels."
+    },
+    {
+      "id": "work-amelie",
+      "title": "Amélie",
+      "kind": "movie",
+      "year": 2001,
+      "summary": "A Montmartre waitress quietly rearranges the lives around her."
+    },
+    {
+      "id": "work-midnight-paris",
+      "title": "Midnight in Paris",
+      "kind": "movie",
+      "year": 2011,
+      "summary": "A writer in Paris slips backward through the city's literary nights."
+    },
+    {
+      "id": "work-before-sunset",
+      "title": "Before Sunset",
+      "kind": "movie",
+      "year": 2004,
+      "summary": "Jesse and Céline walk Paris and talk until sunset."
+    },
+    {
+      "id": "work-davinci",
+      "title": "The Da Vinci Code",
+      "kind": "book",
+      "year": 2003,
+      "franchise": "The Da Vinci Code",
+      "summary": "A symbologist follows a murder at the Louvre into hidden history."
+    },
+    {
+      "id": "work-davinci-film",
+      "title": "The Da Vinci Code (film)",
+      "kind": "movie",
+      "year": 2006,
+      "franchise": "The Da Vinci Code"
+    },
+    {
+      "id": "work-hunchback",
+      "title": "The Hunchback of Notre-Dame",
+      "kind": "book",
+      "year": 1831,
+      "summary": "Victor Hugo's novel of the cathedral and the city around it."
+    },
+    {
+      "id": "work-moveable-feast",
+      "title": "A Moveable Feast",
+      "kind": "book",
+      "year": 1964,
+      "summary": "Hemingway's memoir of writing and walking 1920s Paris."
+    },
+    {
+      "id": "work-emily",
+      "title": "Emily in Paris",
+      "kind": "tv",
+      "year": 2020,
+      "summary": "A Chicago marketer starts over in Paris."
+    }
+  ],
+  "mentions": [
+    {
+      "id": "m-carrie-apt",
+      "workId": "work-satc",
+      "placeId": "place-perry-66",
+      "fictionalName": "Carrie Bradshaw's apartment",
+      "relation": "filming_location",
+      "summary": "The brownstone stoop used as the exterior of Carrie's apartment. The interior was a set; this is the real West Village facade fans still visit.",
+      "confidence": "confirmed",
+      "source": "HBO filming location; 66 Perry Street"
+    },
+    {
+      "id": "m-friends-apt",
+      "workId": "work-friends",
+      "placeId": "place-bedford-90",
+      "fictionalName": "Monica and Rachel's apartment building",
+      "relation": "filming_location",
+      "summary": "The building used for exterior shots of the Friends apartment. The show is set in New York; interiors were filmed in Los Angeles.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-rowling-elephant",
+      "workId": "work-hp-books",
+      "placeId": "place-elephant-house",
+      "relation": "author_workplace",
+      "summary": "Café where J.K. Rowling wrote early chapters of Harry Potter while her baby slept. A real writing table, not a fictional castle.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-hogwarts-hall",
+      "workId": "work-hp-films",
+      "placeId": "place-christ-church",
+      "fictionalName": "Hogwarts Great Hall",
+      "relation": "filming_location",
+      "summary": "Christ Church's dining hall stood in for the Hogwarts Great Hall in the films — a real Oxford room playing a fictional school.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-hogwarts-exterior",
+      "workId": "work-hp-films",
+      "placeId": "place-alnwick",
+      "fictionalName": "Hogwarts grounds / flying lessons",
+      "relation": "filming_location",
+      "summary": "Alnwick Castle was used for Hogwarts exterior scenes, including broomstick lessons.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-hogwarts-express",
+      "workId": "work-hp-films",
+      "placeId": "place-glenfinnan",
+      "fictionalName": "Hogwarts Express route",
+      "relation": "filming_location",
+      "summary": "The Glenfinnan Viaduct is the real railway bridge the Hogwarts Express crosses in the films.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-platform-934",
+      "workId": "work-hp-books",
+      "placeId": "place-kings-cross",
+      "fictionalName": "Platform 9¾",
+      "relation": "story_setting",
+      "summary": "In the novels, students reach Hogwarts from a hidden platform at King's Cross. The station is real; the platform is fictional, later marked for visitors.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-platform-934-film",
+      "workId": "work-hp-films",
+      "placeId": "place-kings-cross",
+      "fictionalName": "Platform 9¾",
+      "relation": "filming_location",
+      "summary": "King's Cross also appears in the films. The tourist photo spot is in the real station concourse.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-diagon-alley",
+      "workId": "work-hp-films",
+      "placeId": "place-leadenhall",
+      "fictionalName": "Diagon Alley",
+      "relation": "filming_location",
+      "summary": "Leadenhall Market's covered lanes were used as Diagon Alley in the first film.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-hogwarts-corridors",
+      "workId": "work-hp-films",
+      "placeId": "place-gloucester-cathedral",
+      "fictionalName": "Hogwarts corridors",
+      "relation": "filming_location",
+      "summary": "Cloisters at Gloucester Cathedral became Hogwarts corridors, including the troll sequence.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-amelie-cafe",
+      "workId": "work-amelie",
+      "placeId": "place-deux-moulins",
+      "fictionalName": "Café des 2 Moulins (Amélie's workplace)",
+      "relation": "filming_location",
+      "summary": "A real Montmartre café that plays itself as Amélie's workplace.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-amelie-canal",
+      "workId": "work-amelie",
+      "placeId": "place-canal-st-martin",
+      "relation": "filming_location",
+      "summary": "Amélie skips stones at the Canal Saint-Martin, a real Paris waterway used as itself.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-midnight-shakespeare",
+      "workId": "work-midnight-paris",
+      "placeId": "place-shakespeare",
+      "relation": "filming_location",
+      "summary": "The famous English-language bookshop appears as part of Gil's Paris.",
+      "confidence": "likely"
+    },
+    {
+      "id": "m-midnight-steps",
+      "workId": "work-midnight-paris",
+      "placeId": "place-saint-etienne",
+      "fictionalName": "The midnight pickup steps",
+      "relation": "filming_location",
+      "summary": "The church steps where the vintage car collects Gil each night.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-before-sunset-shop",
+      "workId": "work-before-sunset",
+      "placeId": "place-shakespeare",
+      "relation": "story_setting",
+      "summary": "Jesse's book reading that restarts the conversation is set at Shakespeare and Company.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-davinci-louvre",
+      "workId": "work-davinci",
+      "placeId": "place-louvre",
+      "relation": "story_setting",
+      "summary": "The novel opens with a murder in the Grand Gallery of the Louvre.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-davinci-film-louvre",
+      "workId": "work-davinci-film",
+      "placeId": "place-louvre",
+      "relation": "filming_location",
+      "summary": "The film was granted unusual access to shoot inside the Louvre.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-davinci-sulpice",
+      "workId": "work-davinci",
+      "placeId": "place-saint-sulpice",
+      "relation": "story_setting",
+      "summary": "Silas searches Saint-Sulpice for the rose line. The church is real; the Priory plot is fiction.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-hunchback-nd",
+      "workId": "work-hunchback",
+      "placeId": "place-notre-dame",
+      "fictionalName": "Notre-Dame Cathedral",
+      "relation": "story_setting",
+      "summary": "Hugo's novel is inseparable from the real cathedral. Quasimodo is fiction; the building is not.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-hemingway-closerie",
+      "workId": "work-moveable-feast",
+      "placeId": "place-closerie",
+      "relation": "author_workplace",
+      "summary": "Hemingway wrote and drank at La Closerie des Lilas, a real café that still operates.",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "m-emily-estrapade",
+      "workId": "work-emily",
+      "placeId": "place-estrapade",
+      "fictionalName": "Emily's apartment square",
+      "relation": "filming_location",
+      "summary": "Place de l'Estrapade stands in as the square outside Emily's apartment.",
+      "confidence": "confirmed"
+    }
+  ]
+}
